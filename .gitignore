@@ -79,6 +79,9 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Dataset loaded from the public URL; do not commit the downloaded copy
+creditcard.csv
+
 # IPython
 profile_default/
 ipython_config.py
